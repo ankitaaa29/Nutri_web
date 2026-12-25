@@ -1,0 +1,45 @@
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: 27px;
+  font-weight: 700;
+  color: var(--color-green-brand);
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  line-height: 1.25;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 10px auto 12px;
+}
+
+.line {
+  width: 48px;
+  height: 1px;
+  background-color: #c7d2c9;
+  display: inline-block;
+}
+
+.emblem {
+  flex-shrink: 0;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: var(--color-text-body);
+  font-weight: 400;
+}
+
+@media (max-width: 640px) {
+  .title {
+    font-size: 22px;
+  }
+}

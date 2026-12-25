@@ -1,0 +1,107 @@
+.section {
+  position: relative;
+  width: 100%;
+  min-height: 510px;
+  background-color: #f4f6f5;
+  background-size: cover;
+  background-position: center 14%;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+}
+
+.inner {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.formCard {
+  background-color: var(--color-green-dark);
+  width: 100%;
+  max-width: 472px;
+  padding: 36px 32px 32px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.heading {
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 500;
+  color: var(--color-white);
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: 24px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.input,
+.textarea {
+  width: 100%;
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.52);
+  color: var(--color-white);
+  font-size: 13px;
+  padding: 10px 14px;
+  outline: none;
+  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.input {
+  height: 40px;
+}
+
+.textarea {
+  min-height: 106px;
+  resize: vertical;
+}
+
+.input::placeholder,
+.textarea::placeholder {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.input:focus,
+.textarea:focus {
+  border-color: var(--color-white);
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+.submitWrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 6px;
+}
+
+.feedback {
+  font-size: 12.5px;
+  text-align: center;
+  padding: 8px 12px;
+  margin-top: 4px;
+}
+
+.feedbackSuccess {
+  background-color: rgba(255, 255, 255, 0.14);
+  color: var(--color-white);
+}
+
+.feedbackError {
+  background-color: rgba(217, 56, 41, 0.25);
+  color: #ffe6e4;
+}
+
+@media (max-width: 768px) {
+  .section {
+    background-position: 75% center;
+  }
+
+  .formCard {
+    max-width: 100%;
+    padding: 28px 22px;
+  }
+}

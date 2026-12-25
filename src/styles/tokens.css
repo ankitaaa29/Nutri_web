@@ -1,0 +1,38 @@
+:root {
+  /* Brand Colors */
+  --color-green-dark: #067222;
+  --color-green-brand: #0b7a29;
+  --color-green-hover: #055e1c;
+  --color-green-hero-overlay: rgba(6, 114, 34, 0.78);
+  --color-green-banner-overlay: rgba(11, 122, 41, 0.85);
+  --color-mint-surface: #e6ffea;
+  --color-accent-red: #d93829;
+  --color-youtube-red: #e52d27;
+
+  /* Neutrals */
+  --color-white: #ffffff;
+  --color-text-primary: #1a1a1a;
+  --color-text-nav: #222222;
+  --color-text-body: #666666;
+  --color-text-muted: #777777;
+  --color-border-light: #e2e2e2;
+
+  /* Footer */
+  --color-footer-bg: #1e222b;
+  --color-footer-bottom-bg: #262b37;
+  --color-footer-text: #a8b0bc;
+  --color-footer-icon-bg: #3e4450;
+
+  /* Typography */
+  --font-heading: 'Montserrat', 'Open Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Open Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Layout */
+  --container-max-width: 1170px;
+  --container-padding-x: 20px;
+
+  /* Transitions & Radii */
+  --transition-fast: 0.2s ease;
+  --transition-base: 0.3s ease;
+  --radius-pill: 9999px;
+}
